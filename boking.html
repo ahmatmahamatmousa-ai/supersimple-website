@@ -1,0 +1,117 @@
+
+2.
+<html>
+<head>
+<title>
+BOOKING
+</title>
+<center>
+<body bgcolor=#00FFFF>
+<form action=kiit method=get>
+<table border="0" frame="box" width="30%" align="center" cellpadding="10" cellspacing="5"
+bgcolor="#C0C0C0">
+<cap􀆟on align=center><h1><u>HOTEL ROOM BOOKING</u></h1></cap􀆟on>
+<tr>
+<td>Your Name:<label style="color: red;">*</label></td><br>
+<td><input type="text" maxlength="30" size="30" name=t1 required placeholder="Enter Full
+Name"></td>
+</tr>
+<tr>
+<td>
+Enter Your Email Address:<label style="color: red;">*</label>
+</td>
+<td>
+<input type="email" required placeholder="Enter Your Email-id">
+</td>
+</tr>
+<td>
+Enter Your Mobile No:<label style="color: red;">*</label>
+</td>
+<td>
+<select>
+<option selected>+91</option>
+<option>+7</option>
+<option>+93</option>
+</select>
+<input type="number" minlength="10" required maxlength="10" placeholder="Enter Your Number">
+</td>
+</tr>
+<tr>
+<td>Address:</td>
+<td><textarea row=5 column=40 required placeholder="Enter your full address"></textarea><br></td>
+</tr>
+<tr>
+<td>City:</td>
+<td><select>
+<option selected>Bhubaneswar</option>
+<option>Delhi</option>
+<option>Chennai</option>
+</select><br></td>
+</tr>
+<tr>
+<td>State:</td>
+<td><select>
+<option selected>Odisha</option>
+<option>Jharkhand</option>
+<option>West Bengal</option>
+</select>
+<br></td>
+</tr>
+<tr>
+<td>Select Room Preference:<label style="color: red;">*</label></td>
+<td><input type="radio" value="M" name="GENDER">Standard
+<input type="radio" value="F" name="GENDER">Deluxe
+<input type="radio" value="F" name="GENDER">Suite
+</td>
+</tr>
+<tr><td>No. of Rooms:<label style="color: red;">*</label></td>
+<td><select id="room-selec􀆟on" name="room_preference" required>
+<option value="connec􀆟ng">Choose No. Of Rooms</op􀆟on>
+<option value="connec􀆟ng">1</option>
+<option value="adjoining">2</option>
+<option value="adjacent">3</option>
+</select></td>
+</tr>
+<tr align="center"> <td><label for="adult">Adults</label></td>
+<td><label for="child">Children</label></td>
+</tr>
+<tr align="center">
+<td>
+<input type="number" id="adult" name="total_adults" placeholder="2" min="1" required>
+</td>
+<td>
+<input type="number" id="child" name="total_children" placeholder="2" min="0" required>
+</td>
+</tr>
+<tr align="center">
+<td>
+<label for="checkin-date">Check-in Date</label>
+</td>
+<td>
+<label for="checkout-date">Check-out Date</label>
+</td>
+</tr>
+<tr align="center">
+<td>
+<input type="date" id="checkin-date" name="checkin" required>
+</td>
+<td>
+<input type="date" id="checkout-date" name="checkout" required>
+</td>
+</tr>
+<tr align="center">
+<td colspan="2" align="center">Anything Else?</td>
+</tr><tr align="center">
+<td colspan="2" align="center"><textarea row=10 column=90 required placeholder="Tell us anything else
+that might be important."></textarea><br></td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="Book The Rooms">
+<input type="reset" value="Reset">
+</td>
+</tr>
+</table>
+</form>
+</body>
+</hmtl>
